@@ -1,0 +1,7 @@
+graph TD
+    Planner --> API[FastAPI Service]
+    Analyst --> CLI[Batch CLI]
+    API --> Normalizer[Normalization Layer]
+    CLI --> Normalizer
+    Normalizer --> Analyzer[KPI Analyzer]
+    Analyzer --> Classifier[Grade and Tier Classifier]

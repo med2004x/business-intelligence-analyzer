@@ -1,0 +1,7 @@
+flowchart LR
+    RawKPI --> Normalize[Normalize ratios]
+    Normalize --> Benchmarks[Compare to targets]
+    Benchmarks --> Weight[Apply weighted contributions]
+    Weight --> Score[Calculate score]
+    Score --> Tier[Assign tier]
+    Tier --> Output[Return analysis]

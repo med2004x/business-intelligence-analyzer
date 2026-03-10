@@ -1,0 +1,7 @@
+sequenceDiagram
+    Client->>API: POST /analyze
+    API->>Schema: Validate KPI payload
+    Schema->>Normalizer: Normalize metrics
+    Normalizer->>Analyzer: Score business unit
+    Analyzer->>Classifier: Assign grade and tier
+    Classifier-->>Client: analysis response
